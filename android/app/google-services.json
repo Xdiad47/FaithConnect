@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "560942347862",
+    "project_id": "faithconnect-de58a",
+    "storage_bucket": "faithconnect-de58a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:560942347862:android:d31b41dde438fdf1836df7",
+        "android_client_info": {
+          "package_name": "com.faithconnect.faithconnect"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "560942347862-c4m0ag4usnli9sd3rf43bci3iskrg9o0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmQwauCfOV2iSE8LBD4L91hNk0DCHGgGo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "560942347862-c4m0ag4usnli9sd3rf43bci3iskrg9o0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
