@@ -169,5 +169,5 @@ MIT License © 2026 FaithConnect
 
 ***
 
-## **🎯 DOWNLOAD & USE:**
+
 
